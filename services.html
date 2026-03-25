@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Everbright Productions</title>
+    <meta name="description" content="Photography services and packages provided by Everbright Productions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">
+                <img src="assets/logo-white.png" alt="Everbright Productions Logo" class="brand-logo"></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="review.html">Review</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li class="dropdown">
+                <a href="portfolio.html">Portfolio +</a>
+                <ul class="dropdown-menu">
+                    <li><a href="portfolio.html#portraits">Portraits</a></li>
+                    <li><a href="portfolio.html#events">Events</a></li>
+                    <li><a href="portfolio.html#lifestyle">Lifestyle</a></li>
+                    <li><a href="portfolio.html#campaigns">Campaigns</a></li>
+                </ul>
+            </li>
+        </ul>
+        <a href="contact.html" class="btn-primary nav-cta">Book a Session</a>
+        <div class="hamburger"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+    </nav>
+
+    <section class="page-hero"
+        style="background-image: url('https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=2070&auto=format&fit=crop');">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content fade-in-up">
+            <h2 class="subheading">OUR PACKAGES</h2>
+            <h1 class="heading">Services</h1>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title text-center fade-in-up">What We Offer</h2>
+            <div class="divider mx-auto"></div>
+
+            <div class="services-grid mt-4">
+                <div class="service-card fade-in-up">
+                    <h3>Personal Portraits</h3>
+                    <p>Intimate, calm, and focused on revealing your true self. Perfect for headshots, personal
+                        branding, or artistic portraits.</p>
+                    <a href="contact.html" class="btn-text">Inquire Now &rarr;</a>
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=2070&auto=format&fit=crop"
+                            alt="Portrait">
+                    </div>
+                </div>
+                <div class="service-card fade-in-up delay-1">
+                    <h3>Events & Experiences</h3>
+                    <p>Capturing the warmth, clarity, and purpose of your special moments, including weddings, corporate
+                        events, and parties.</p>
+                    <a href="contact.html" class="btn-text">Inquire Now &rarr;</a>
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop"
+                            alt="Events">
+                    </div>
+                </div>
+                <div class="service-card fade-in-up delay-2">
+                    <h3>Lifestyle & Campaigns</h3>
+                    <p>Editorial-style imagery to elevate your brand's presence and narrative. Suited for lookbooks,
+                        social media, and advertising.</p>
+                    <a href="contact.html" class="btn-text">Inquire Now &rarr;</a>
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1517457210565-d60232d3ef0c?q=80&w=2070&auto=format&fit=crop"
+                            alt="Campaigns">
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 fade-in-up">
+                <p class="subtitle" style="margin-bottom: 2rem;">HAVE A CUSTOM REQUEST?</p>
+                <a href="contact.html" class="btn-primary">Get a Custom Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer mt-0">
+        <div class="container text-center">
+            <p>&copy; <span id="year"></span> Everbright Productions. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

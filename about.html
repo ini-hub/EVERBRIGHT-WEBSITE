@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Everbright Productions</title>
+    <meta name="description"
+        content="We are a portrait and lifestyle photography team dedicated to capturing authentic moments.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+    <style>
+        .about-header-text p {
+            font-size: 1.125rem;
+            color: var(--color-text-muted);
+        }
+
+        .about-manifesto {
+            background-color: var(--color-text);
+            color: var(--color-bg-dark);
+            padding: 8rem 0;
+        }
+
+        .about-manifesto img {
+            width: 80%;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .manifesto-title {
+            font-size: 1.5rem;
+            letter-spacing: 0.2em;
+            font-family: var(--font-heading);
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .manifesto-subtitle {
+            letter-spacing: 0.2em;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        .about-footer {
+            padding: 8rem 0;
+        }
+
+        .about-footer-title {
+            font-size: 3.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">
+                <img src="assets/logo-white.png" alt="Everbright Productions Logo" class="brand-logo"></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="review.html">Review</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li class="dropdown">
+                <a href="portfolio.html">Portfolio +</a>
+                <ul class="dropdown-menu">
+                    <li><a href="portfolio.html#portraits">Portraits</a></li>
+                    <li><a href="portfolio.html#events">Events</a></li>
+                    <li><a href="portfolio.html#lifestyle">Lifestyle</a></li>
+                    <li><a href="portfolio.html#campaigns">Campaigns</a></li>
+                </ul>
+            </li>
+        </ul>
+        <a href="contact.html" class="btn-primary nav-cta">Book a Session</a>
+        <div class="hamburger">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </div>
+    </nav>
+
+    <section class="about-header" style="padding-top: 15rem; padding-bottom: 5rem;">
+        <div class="container about-grid fade-in-up">
+            <div class="about-header-text">
+                <p>We are a portrait and lifestyle photography team dedicated to capturing authentic moments with a
+                    calm, editorial approach. From personal branding and family milestones to commercial projects and
+                    event coverage, we focus on creating timeless images that tell your story.</p>
+            </div>
+            <div class="about-header-text">
+                <p>Our team works seamlessly with natural light, clean compositions, and a thoughtful editing style. We
+                    believe every session should feel effortless and enjoyable—leaving you with photographs you'll
+                    treasure for years to come.</p>
+            </div>
+        </div>
+        <div class="container mt-4 reveal-image delay-2">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=2070&auto=format&fit=crop"
+                style="width: 100%; height: 50vh; object-fit: cover; border-radius: 4px;" alt="Event Setup">
+        </div>
+    </section>
+
+    <section class="about-manifesto">
+        <div class="container about-grid align-items-center">
+            <div class="reveal-image">
+                <img src="https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?q=80&w=2070&auto=format&fit=crop"
+                    style="height: 500px; object-fit: cover;" alt="Storytelling">
+            </div>
+            <div class="fade-in-up delay-1">
+                <h3 class="manifesto-title">Storytelling</h3>
+                <p class="manifesto-subtitle">Through<br>Composition</p>
+            </div>
+        </div>
+
+        <div class="container about-grid align-items-center mt-4">
+            <div class="fade-in-up delay-1 text-right" style="text-align: right;">
+                <h3 class="manifesto-title">Minimalist</h3>
+                <p class="manifesto-subtitle">Curated Details</p>
+            </div>
+            <div class="reveal-image" style="display:flex; justify-content: flex-end;">
+                <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?q=80&w=2067&auto=format&fit=crop"
+                    style="height: 400px; object-fit: cover;" alt="Minimalist">
+            </div>
+        </div>
+    </section>
+
+    <section class="about-footer">
+        <div class="container about-grid">
+            <div class="fade-in-up">
+                <h2 class="about-footer-title" style="font-family: var(--font-heading);">We are EVERBRIGHT, the team
+                    behind the lens</h2>
+            </div>
+            <div class="fade-in-up delay-1">
+                <p
+                    style="letter-spacing: 0.15em; font-size: 0.8rem; text-transform: uppercase; margin-top:2rem; color: var(--color-text-muted);">
+                    Based in Lagos, Nigeria, and available for projects worldwide.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="reveal-image">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=2070&auto=format&fit=crop"
+            style="width: 100%; height: 75vh; object-fit: cover; display: block;" alt="Team Hands">
+        <div style="position: absolute; bottom: 15%; width: 100%; text-align: center;">
+            <h2
+                style="font-size: 3rem; color: #fff; font-family: var(--font-heading); text-shadow: 0 4px 20px rgba(0,0,0,0.5);">
+                All relationships are based on trust & common values</h2>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer mt-0">
+        <div class="container text-center">
+            <p>&copy; <span id="year"></span> Everbright Productions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
